@@ -1,0 +1,291 @@
+{
+  "random_seed": 42,
+  "dataset": {
+    "rows": 4424,
+    "features": 36,
+    "train_rows": 3539,
+    "test_rows": 885,
+    "class_counts": {
+      "Dropout": 1421,
+      "Enrolled": 794,
+      "Graduate": 2209
+    },
+    "train_class_counts": {
+      "Dropout": 1137,
+      "Enrolled": 635,
+      "Graduate": 1767
+    },
+    "test_class_counts": {
+      "Dropout": 284,
+      "Enrolled": 159,
+      "Graduate": 442
+    }
+  },
+  "best_model_name": "HistGradientBoosting",
+  "model_comparison": [
+    {
+      "model_name": "Baseline: Dummy (Mayoritaria)",
+      "cv_accuracy_mean": 0.4992935855328874,
+      "cv_accuracy_std": 0.0006316577471323342,
+      "cv_macro_f1_mean": 0.22201273668881658,
+      "cv_macro_f1_std": 0.00018733422779423448,
+      "test_metrics": {
+        "accuracy": 0.4994350282485876,
+        "macro_precision": 0.1664783427495292,
+        "macro_recall": 0.3333333333333333,
+        "macro_f1": 0.22205476011052497,
+        "weighted_f1": 0.33270577616560015,
+        "roc_auc_ovr_macro": 0.5
+      }
+    },
+    {
+      "model_name": "Baseline: Árbol de Decisión (prof=5)",
+      "cv_accuracy_mean": 0.7383417639584782,
+      "cv_accuracy_std": 0.01178328793020856,
+      "cv_macro_f1_mean": 0.6570500663478147,
+      "cv_macro_f1_std": 0.016473004350031097,
+      "test_metrics": {
+        "accuracy": 0.7559322033898305,
+        "macro_precision": 0.7104944054693526,
+        "macro_recall": 0.6601651563001237,
+        "macro_f1": 0.6729254881603127,
+        "weighted_f1": 0.7395787193776651,
+        "roc_auc_ovr_macro": 0.8427030371488532
+      }
+    },
+    {
+      "model_name": "Baseline: Regresión Logística",
+      "cv_accuracy_mean": 0.775357402568344,
+      "cv_accuracy_std": 0.009523822498129747,
+      "cv_macro_f1_mean": 0.7000511642625241,
+      "cv_macro_f1_std": 0.015607522030867333,
+      "test_metrics": {
+        "accuracy": 0.7762711864406779,
+        "macro_precision": 0.7239873085347872,
+        "macro_recall": 0.6946311943967132,
+        "macro_f1": 0.7035797434965749,
+        "weighted_f1": 0.7654776142859456,
+        "roc_auc_ovr_macro": 0.8828697827359623
+      }
+    },
+    {
+      "model_name": "Random Forest (200 árboles)",
+      "cv_accuracy_mean": 0.7671661112842518,
+      "cv_accuracy_std": 0.010194411966772293,
+      "cv_macro_f1_mean": 0.669664459635993,
+      "cv_macro_f1_std": 0.01979444240082439,
+      "test_metrics": {
+        "accuracy": 0.7762711864406779,
+        "macro_precision": 0.7411433172302737,
+        "macro_recall": 0.670722357232651,
+        "macro_f1": 0.6792635441284814,
+        "weighted_f1": 0.7521352260488289,
+        "roc_auc_ovr_macro": 0.8899928606921635
+      }
+    },
+    {
+      "model_name": "HistGradientBoosting",
+      "cv_accuracy_mean": 0.7767678341684048,
+      "cv_accuracy_std": 0.014380935927023938,
+      "cv_macro_f1_mean": 0.711004435847101,
+      "cv_macro_f1_std": 0.01401216096311217,
+      "test_metrics": {
+        "accuracy": 0.7536723163841808,
+        "macro_precision": 0.6960674157303371,
+        "macro_recall": 0.6820640682937661,
+        "macro_f1": 0.6875677472383913,
+        "weighted_f1": 0.7481110989204626,
+        "roc_auc_ovr_macro": 0.8788754752194313
+      }
+    }
+  ],
+  "best_classification_report": {
+    "Dropout": {
+      "precision": 0.7715355805243446,
+      "recall": 0.7253521126760564,
+      "f1-score": 0.7477313974591652,
+      "support": 284.0
+    },
+    "Enrolled": {
+      "precision": 0.5,
+      "recall": 0.4339622641509434,
+      "f1-score": 0.46464646464646464,
+      "support": 159.0
+    },
+    "Graduate": {
+      "precision": 0.8166666666666667,
+      "recall": 0.8868778280542986,
+      "f1-score": 0.8503253796095445,
+      "support": 442.0
+    },
+    "accuracy": 0.7536723163841808,
+    "macro avg": {
+      "precision": 0.6960674157303371,
+      "recall": 0.6820640682937661,
+      "f1-score": 0.6875677472383913,
+      "support": 885.0
+    },
+    "weighted avg": {
+      "precision": 0.7452912672718424,
+      "recall": 0.7536723163841808,
+      "f1-score": 0.7481110989204626,
+      "support": 885.0
+    }
+  },
+  "confusion_matrix": {
+    "labels": [
+      "Dropout",
+      "Enrolled",
+      "Graduate"
+    ],
+    "matrix": [
+      [
+        206,
+        40,
+        38
+      ],
+      [
+        40,
+        69,
+        50
+      ],
+      [
+        21,
+        29,
+        392
+      ]
+    ]
+  },
+  "top_importances": [
+    {
+      "feature": "Curricular units 2nd sem (approved)",
+      "label_es": "2.º sem: materias aprobadas",
+      "importance_mean": 0.17984819564513477,
+      "importance_std": 0.007940001920659067
+    },
+    {
+      "feature": "Tuition fees up to date",
+      "label_es": "Colegiatura al corriente",
+      "importance_mean": 0.04048510036453974,
+      "importance_std": 0.003047814665115517
+    },
+    {
+      "feature": "Curricular units 1st sem (approved)",
+      "label_es": "1.º sem: materias aprobadas",
+      "importance_mean": 0.03168211191819779,
+      "importance_std": 0.006511330701432267
+    },
+    {
+      "feature": "Curricular units 2nd sem (evaluations)",
+      "label_es": "2.º sem: evaluaciones",
+      "importance_mean": 0.013725186588672411,
+      "importance_std": 0.00972123766550211
+    },
+    {
+      "feature": "GDP",
+      "label_es": "Crecimiento del PIB (%)",
+      "importance_mean": 0.012543136370298824,
+      "importance_std": 0.004496871608221286
+    },
+    {
+      "feature": "Debtor",
+      "label_es": "Adeudos financieros",
+      "importance_mean": 0.011296358113614468,
+      "importance_std": 0.005370917039595773
+    },
+    {
+      "feature": "Father's occupation",
+      "label_es": "Ocupación del padre",
+      "importance_mean": 0.009492592288197344,
+      "importance_std": 0.00594983114829058
+    },
+    {
+      "feature": "Course",
+      "label_es": "Carrera / Programa",
+      "importance_mean": 0.00922911285311383,
+      "importance_std": 0.010230498654759413
+    },
+    {
+      "feature": "Mother's qualification",
+      "label_es": "Escolaridad de la madre",
+      "importance_mean": 0.007861236725925314,
+      "importance_std": 0.0056317266175763825
+    },
+    {
+      "feature": "Age at enrollment",
+      "label_es": "Edad al ingreso",
+      "importance_mean": 0.0069312526335888695,
+      "importance_std": 0.008481122403330973
+    },
+    {
+      "feature": "Curricular units 2nd sem (grade)",
+      "label_es": "2.º sem: promedio (0-20)",
+      "importance_mean": 0.0056940893700337504,
+      "importance_std": 0.004703252895591583
+    },
+    {
+      "feature": "Curricular units 2nd sem (enrolled)",
+      "label_es": "2.º sem: materias inscritas",
+      "importance_mean": 0.004644142535413676,
+      "importance_std": 0.004311209167380384
+    },
+    {
+      "feature": "Previous qualification",
+      "label_es": "Estudio previo",
+      "importance_mean": 0.003870642487846765,
+      "importance_std": 0.002777321151760069
+    },
+    {
+      "feature": "Curricular units 1st sem (evaluations)",
+      "label_es": "1.º sem: evaluaciones",
+      "importance_mean": 0.003632384817652623,
+      "importance_std": 0.005071292854527321
+    },
+    {
+      "feature": "Inflation rate",
+      "label_es": "Tasa de inflación (%)",
+      "importance_mean": 0.003509697923966937,
+      "importance_std": 0.0056672084154433065
+    }
+  ],
+  "fairness_audit": [
+    {
+      "subgroup": "Género: Femenino (0)",
+      "n_test": 570,
+      "accuracy": 0.7684210526315789,
+      "macro_f1": 0.6842627496997155,
+      "dropout_recall": 0.7266187050359713
+    },
+    {
+      "subgroup": "Género: Masculino (1)",
+      "n_test": 315,
+      "accuracy": 0.726984126984127,
+      "macro_f1": 0.6818160597572364,
+      "dropout_recall": 0.7241379310344828
+    },
+    {
+      "subgroup": "Sin beca (0)",
+      "n_test": 680,
+      "accuracy": 0.7279411764705882,
+      "macro_f1": 0.6825086209763521,
+      "dropout_recall": 0.7358490566037735
+    },
+    {
+      "subgroup": "Con beca (1)",
+      "n_test": 205,
+      "accuracy": 0.8390243902439024,
+      "macro_f1": 0.6324766903401918,
+      "dropout_recall": 0.5789473684210527
+    }
+  ],
+  "early_warning_1st_sem_ablation": {
+    "accuracy": 0.7333333333333333,
+    "macro_precision": 0.6710871841369622,
+    "macro_recall": 0.6547305690198564,
+    "macro_f1": 0.6606084337828153,
+    "weighted_f1": 0.7260366978002066,
+    "roc_auc_ovr_macro": 0.8548358574188448,
+    "dropout_recall": 0.7112676056338029,
+    "num_features": 30
+  }
+}

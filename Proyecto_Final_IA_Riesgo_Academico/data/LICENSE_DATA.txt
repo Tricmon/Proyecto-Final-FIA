@@ -1,0 +1,29 @@
+DATASET SOURCE AND LICENSE EVIDENCE
+==================================
+
+Title: Predict Students' Dropout and Academic Success
+Authors: Valentim Realinho, Mónica Vieira Martins, Jorge Machado, Luís Baptista (2021)
+Institution: Polytechnic Institute of Portalegre (Portugal)
+Repository: UCI Machine Learning Repository (Dataset ID: 697)
+Direct URL: https://archive.ics.uci.edu/dataset/697/predict+students+dropout+and+academic+success
+Archive URL: https://archive.ics.uci.edu/static/public/697/predict+students+dropout+and+academic+success.zip
+DOI: https://doi.org/10.24432/C5MC89
+Reference Publication:
+  Realinho, V., Machado, J., Baptista, L., & Martins, M. V. (2022).
+  "Predicting Student Dropout and Academic Success." Data, 7(11), 146.
+  https://doi.org/10.3390/data7110146
+
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+URL: https://creativecommons.org/licenses/by/4.0/
+
+Permitted Use:
+  Under CC BY 4.0, this dataset may be shared, copied, redistributed, and adapted
+  for academic, research, and commercial purposes, provided appropriate credit is
+  given to the original authors and source.
+
+Privacy and Sensitive Information Statement:
+  The original dataset was anonymized prior to public release. It contains no
+  personally identifiable information (PII) such as student names, national IDs,
+  email addresses, phone numbers, or home addresses. Demographic attributes
+  (e.g., Gender, Age at enrollment, Scholarship holder, International) are
+  retained strictly in coded/numerical form and audited for algorithmic fairness.
